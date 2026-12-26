@@ -79,3 +79,5 @@ require (
 	sigs.k8s.io/structured-merge-diff/v7 v7.0.1 // indirect
 	sigs.k8s.io/yaml v1.6.0 // indirect
 )
+
+replace github.com/k0sproject/rig/v2 => github.com/100milliongold/rig/v2 v2.2.2-0.20261226073031-bc3f17a73260

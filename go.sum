@@ -1,3 +1,5 @@
+github.com/100milliongold/rig/v2 v2.2.2-0.20261226073031-bc3f17a73260 h1:8BFXWHa8Au8KgHFzuaZI9Q84SndQ7J2QLM0BC4L/pAU=
+github.com/100milliongold/rig/v2 v2.2.2-0.20261226073031-bc3f17a73260/go.mod h1:cgzqYe/A9+Ku4vVLttB8NsxhGZa36vpzP6jFNe7xpbM=
 github.com/AlecAivazis/survey/v2 v2.3.7 h1:6I/u8FvytdGsgonrYsVn2t8t4QiRnh6QSTqkkhIiSjQ=
 github.com/AlecAivazis/survey/v2 v2.3.7/go.mod h1:xUTIdE4KCOIjsBAE1JYsUPoCqYdZ1reCfTwbto0Fduo=
 github.com/Azure/go-ntlmssp v0.1.1 h1:l+FM/EEMb0U9QZE7mKNEDw5Mu3mFiaa2GKOoTSsNDPw=
@@ -86,8 +88,6 @@ github.com/jellydator/validation v1.2.0 h1:z3P3Hk5kdT9epXDraWAfMZtOIUM7UQ0PkNAnF
 github.com/jellydator/validation v1.2.0/go.mod h1:AaCjfkQ4Ykdcb+YCwqCtaI3wDsf2UAGhJ06lJs0VgOw=
 github.com/k0sproject/dig v0.4.0 h1:yBxFUUxNXAMGBg6b7c6ypxdx/o3RmhoI5v5ABOw5tn0=
 github.com/k0sproject/dig v0.4.0/go.mod h1:rlZ7N7ZEcB4Fi96TPXkZ4dqyAiDWOGLapyL9YpZ7Qz4=
-github.com/k0sproject/rig/v2 v2.4.1 h1:VfNaY5HQDl3oYzzWxPr4J+Sk8+e1MrY/qNQtNwSOVyM=
-github.com/k0sproject/rig/v2 v2.4.1/go.mod h1:cgzqYe/A9+Ku4vVLttB8NsxhGZa36vpzP6jFNe7xpbM=
 github.com/k0sproject/version v0.8.0 h1:Yh1SFDeBqQ7etrGwffY8bWKdbAUjeBOhiZ6oQuuz4sM=
 github.com/k0sproject/version v0.8.0/go.mod h1:iNV3O8blndsQhxZ8zACfpQhrLDlrTvDlCzx+vgCFtSI=
 github.com/kballard/go-shellquote v0.0.0-20180428030007-95032a82bc51 h1:Z9n2FFNUXsshfwJMBgNA0RU6/i7WVaAegv3PtuIHPMs=
