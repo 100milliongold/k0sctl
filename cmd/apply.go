@@ -19,6 +19,7 @@ var applyCommand = &cli.Command{
 	Usage: "Apply a k0sctl configuration",
 	Flags: []cli.Flag{
 		configFlag,
+		askBecomePassFlag,
 		concurrencyFlag,
 		concurrentUploadsFlag,
 		dryRunFlag,

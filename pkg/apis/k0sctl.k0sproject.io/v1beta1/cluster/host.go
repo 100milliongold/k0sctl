@@ -25,6 +25,7 @@ import (
 	rig "github.com/k0sproject/rig/v2"
 	rigos "github.com/k0sproject/rig/v2/os"
 	"github.com/k0sproject/rig/v2/remotefs"
+	"github.com/k0sproject/rig/v2/sudo"
 	"github.com/k0sproject/version"
 	sloglogrus "github.com/samber/slog-logrus/v2"
 	log "github.com/sirupsen/logrus"
@@ -52,11 +53,15 @@ func (h *Host) Connect(ctx context.Context) error {
 		// errors are worth another attempt. With rig's retry on as well, a
 		// single call would retry until the context ends and those loops would
 		// only see the last error.
-		client, err := rig.NewClient(
+		opts := []rig.ClientOption{
 			rig.WithConnectionFactory(&h.CompositeConfig),
 			rig.WithLogger(rigLogger),
 			rig.WithRetry(false),
-		)
+		}
+		if h.BecomePassword != "" {
+			opts = append(opts, rig.WithSudoProvider(sudo.PasswordProvider(h.BecomePassword)))
+		}
+		client, err := rig.NewClient(opts...)
 		if err != nil {
 			return fmt.Errorf("create rig client: %w", err)
 		}
@@ -77,6 +82,10 @@ func (h *Host) String() string {
 type Host struct {
 	rig.CompositeConfig `yaml:",inline"`
 	*rig.Client         `yaml:"-"`
+
+	// BecomePassword is the password sudo asks the connecting user for. It is
+	// only ever set from the command line or the environment.
+	BecomePassword string `yaml:"-"`
 
 	Role                   string            `yaml:"role"`
 	Reset                  bool              `yaml:"reset,omitempty"`

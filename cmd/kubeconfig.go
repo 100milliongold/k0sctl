@@ -30,6 +30,7 @@ var kubeconfigCommand = &cli.Command{
 			DefaultText: "k0s-cluster",
 		},
 		configFlag,
+		askBecomePassFlag,
 		dryRunFlag,
 		forceFlag,
 		debugFlag,

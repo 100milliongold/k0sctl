@@ -348,7 +348,7 @@ A list of cluster hosts. Host requirements:
 
 * Linux nodes are supported for all roles.
 * Windows nodes can join as `worker` hosts when reachable over SSH or WinRM. This support is experimental and requires k0s version &gt;= 1.34.
-* On Linux, the SSH user must either be root or have passwordless `sudo` (or `doas`) access. Windows workers must allow WinRM access for the configured user (defaults to `Administrator`).
+* On Linux, the SSH user must either be root or have `sudo` (or passwordless `doas`) access. If `sudo` asks for a password, use `--ask-become-pass` or set the `K0SCTL_BECOME_PASSWORD` environment variable. The same password is used on every host. Windows workers must allow WinRM access for the configured user (defaults to `Administrator`).
 * The host must fulfill the k0s system requirements
 
 See [host object documentation](#host-fields) below.

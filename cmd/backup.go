@@ -23,6 +23,7 @@ var backupCommand = &cli.Command{
 			Usage:   "Output path for the backup. Default is k0s_backup_<timestamp>.tar.gz in current directory",
 		},
 		configFlag,
+		askBecomePassFlag,
 		dryRunFlag,
 		concurrencyFlag,
 		forceFlag,

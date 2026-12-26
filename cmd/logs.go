@@ -12,6 +12,7 @@ var logsCommand = &cli.Command{
 	Usage: "Show the k0s service logs of the cluster hosts",
 	Flags: []cli.Flag{
 		configFlag,
+		askBecomePassFlag,
 		&cli.StringSliceFlag{
 			Name:    "address",
 			Usage:   "Only show the logs of the host with this address (can be given multiple times)",

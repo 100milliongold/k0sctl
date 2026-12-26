@@ -14,6 +14,7 @@ var resetCommand = &cli.Command{
 	Usage: "Remove traces of k0s from all of the hosts",
 	Flags: []cli.Flag{
 		configFlag,
+		askBecomePassFlag,
 		concurrencyFlag,
 		dryRunFlag,
 		forceFlag,

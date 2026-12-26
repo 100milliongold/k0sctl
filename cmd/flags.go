@@ -334,6 +334,9 @@ func readConfig(ctx *cli.Context) (*v1beta1.Cluster, error) {
 	if err := cfg.Validate(); err != nil {
 		return nil, fmt.Errorf("cluster config validation failed: %w", err)
 	}
+	if err := setBecomePassword(ctx, cfg); err != nil {
+		return nil, err
+	}
 	return cfg, nil
 }
 
